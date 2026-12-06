@@ -1,0 +1,101 @@
+{
+  "version": "campus-1",
+  "brand": {
+    "file": "brand/xjtu-logo-official.png",
+    "source": "https://vi.xjtu.edu.cn/img/a4-2xhred.png",
+    "reference": "https://vi.xjtu.edu.cn/ksxz/ksxz2.htm",
+    "note": "Official published PNG, preserved unmodified; no fabricated SVG. School retains rights."
+  },
+  "illustrations": {
+    "tool": "built-in image_gen",
+    "format": "transparent PNG",
+    "note": "Independent decorative watercolor interpretations of supplied reference; not measured architectural reproductions. Main-building silhouette also referenced official VI building sheet. No generated school lettering or emblems.",
+    "files": [
+      "campus-gate-sepia.png",
+      "campus-silhouette.png",
+      "ginkgo-branch.png",
+      "main-building-sepia.png",
+      "tengfei-tower-sepia.png"
+    ]
+  },
+  "textures": {
+    "tool": "built-in image_gen",
+    "files": [
+      "dust-particles.png",
+      "paper-edge-wash.png",
+      "paper-grain.png"
+    ]
+  },
+  "icons": {
+    "format": "SVG",
+    "viewBox": "0 0 24 24",
+    "stroke": "currentColor, 1.8",
+    "source": "project native icon system, standardized"
+  },
+  "imageMetadata": [
+    {
+      "file": "brand/xjtu-logo-official.png",
+      "width": 2935,
+      "height": 786,
+      "bytes": 261312,
+      "alpha": true
+    },
+    {
+      "file": "illustrations/campus-gate-sepia.png",
+      "width": 2172,
+      "height": 724,
+      "bytes": 3164946,
+      "alpha": true
+    },
+    {
+      "file": "illustrations/campus-silhouette.png",
+      "width": 2172,
+      "height": 724,
+      "bytes": 993819,
+      "alpha": true
+    },
+    {
+      "file": "illustrations/ginkgo-branch.png",
+      "width": 1881,
+      "height": 836,
+      "bytes": 1612926,
+      "alpha": true
+    },
+    {
+      "file": "illustrations/main-building-sepia.png",
+      "width": 2172,
+      "height": 724,
+      "bytes": 2343140,
+      "alpha": true
+    },
+    {
+      "file": "illustrations/tengfei-tower-sepia.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2577609,
+      "alpha": true
+    },
+    {
+      "file": "textures/dust-particles.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 151491,
+      "alpha": true
+    },
+    {
+      "file": "textures/paper-edge-wash.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 848955,
+      "alpha": true
+    },
+    {
+      "file": "textures/paper-grain.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2177783,
+      "alpha": false
+    }
+  ],
+  "prompts": "docs/campus/生成提示词.md (project root)"
+}

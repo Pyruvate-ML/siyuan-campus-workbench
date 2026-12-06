@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>思源 · 西交大学习工作台</title>
+    <link rel="icon" href="icons/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles/tokens.css?v=campus-2" />
+    <link rel="stylesheet" href="styles/base.css?v=campus-2" />
+    <link rel="stylesheet" href="styles/scene.css?v=campus-2" />
+    <link rel="stylesheet" href="styles/shell.css?v=campus-2" />
+    <link rel="stylesheet" href="styles/components.css?v=campus-2" />
+    <link rel="stylesheet" href="styles/workbench.css?v=campus-2" />
+  </head>
+  <body>
+    <!-- 整页唯一背景层与光泽层：装饰性，不参与布局，不承载业务信息 -->
+    <div class="sky" aria-hidden="true">
+      <picture class="sky__picture" data-sky-picture>
+        <img class="sky__image" alt="" data-sky-image />
+      </picture>
+      <div class="sky__sheen"></div>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="js/main.js?v=campus-2"></script>
+  </body>
+</html>
