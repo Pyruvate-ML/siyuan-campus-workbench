@@ -1,0 +1,21 @@
+/* Independent decoration layers never carry UI or intercept interaction. */
+.sky { position:fixed; inset:0; pointer-events:none; z-index:var(--z-sky); background:var(--paper-deep); }
+.sky__picture,.sky__sheen { display:none; }
+.campus-decoration { position:absolute; inset:0; z-index:0; overflow:hidden; pointer-events:none; border-radius:inherit; }
+.campus-decoration::before,.campus-decoration::after { content:''; position:absolute; inset:0; pointer-events:none; }
+.campus-decoration::before { background:url('../assets/campus/textures/paper-grain.png') repeat; background-size:var(--paper-tile); opacity:var(--texture-opacity); }
+.campus-decoration::after { background:url('../assets/campus/textures/paper-edge-wash.png') center/100% 100% no-repeat; opacity:var(--campus-edge-opacity); }
+.campus-art { position:absolute; display:block; background-repeat:no-repeat; background-size:contain; pointer-events:none; }
+.campus-art--tower { width:var(--campus-tower-width); height:var(--campus-tower-height); bottom:0; left:0; background-image:url('../assets/campus/illustrations/tengfei-tower-sepia.png'); background-position:left bottom; opacity:var(--campus-tower-opacity); }
+.campus-art--gate { width:var(--campus-gate-width); height:var(--campus-footer-height); bottom:0; right:0; background-image:url('../assets/campus/illustrations/campus-gate-sepia.png'); background-position:right bottom; opacity:var(--campus-edge-opacity); }
+.campus-art--ginkgo { width:var(--campus-leaf-width); height:var(--campus-leaf-height); top:0; right:0; background-image:url('../assets/campus/illustrations/ginkgo-branch.png'); background-position:right top; opacity:var(--campus-ginkgo-opacity); }
+.campus-art--silhouette { width:100%; height:var(--campus-footer-height); bottom:0; background-image:url('../assets/campus/illustrations/campus-silhouette.png'); background-size:100% auto; background-position:center bottom; opacity:var(--campus-edge-opacity); }
+.textures--off .campus-decoration::before,.textures--off .campus-decoration::after { display:none; }
+
+.campus-art--ginkgo { transform-origin:top right; animation:campus-leaves var(--motion-sky-duration) ease-in-out infinite alternate; }
+@keyframes campus-leaves { to { transform:rotate(var(--leaf-sway)); } }
+.sky--paused .campus-art { animation:none; }
+
+.campus-art--dust { inset:0; background:url('../assets/campus/textures/dust-particles.png') center/cover; opacity:var(--dust-opacity); }
+.textures--off .campus-art--dust { display:none; }
+.app--settings .campus-art--gate { background-image:url('../assets/campus/illustrations/main-building-sepia.png'); }

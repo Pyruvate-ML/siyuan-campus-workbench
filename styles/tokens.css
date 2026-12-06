@@ -1,0 +1,267 @@
+/* Campus design tokens · approved reference, 2026-11-12. */
+:root {
+  --timetable-min-width: 760px;
+  --badge-height: 22px;
+  --blur-glass: 0px;
+  --board-padding: 16px;
+  --border-accent: 2px;
+  --border-glass: var(--border);
+  --border-strong: 2px;
+  --border-width: 1px;
+  --brand-mark: 28px;
+  --check-size: 16px;
+  --color-bg: var(--paper);
+  --color-border: var(--border);
+  --color-border-strong: var(--sand);
+  --color-border-subtle: var(--divider);
+  --color-course-0-bg: #F2E3E1;
+  --color-course-0-fg: #8B1E2D;
+  --color-course-1-bg: #E8EDE4;
+  --color-course-1-fg: #466342;
+  --color-course-2-bg: #EAE5EE;
+  --color-course-2-fg: #675278;
+  --color-course-3-bg: #F3E7D6;
+  --color-course-3-fg: #865D2F;
+  --color-course-4-bg: #F0E4E2;
+  --color-course-4-fg: #914A42;
+  --color-course-5-bg: #E3EBEA;
+  --color-course-5-fg: #416961;
+  --color-danger-bg: #fdeeee;
+  --color-danger-text: var(--danger);
+  --color-ok-bg: #e9f5ea;
+  --color-ok-text: var(--success);
+  --color-on-primary: #ffffff;
+  --color-primary: var(--xjtu-red);
+  --color-primary-active: var(--xjtu-red-hover);
+  --color-primary-bg: var(--xjtu-red-soft);
+  --color-primary-text: var(--xjtu-red);
+  --color-scrim: #2b3440;
+  --color-surface: var(--paper-light);
+  --color-surface-muted: var(--paper-deep);
+  --color-text: var(--ink);
+  --color-text-secondary: var(--ink-muted);
+  --color-text-tertiary: var(--ink-muted);
+  --color-warn-bg: #fdf4e4;
+  --color-warn-text: #88561F;
+  --control-height: 44px;
+  --control-height-sm: 44px;
+  --control-max: 380px;
+  --duration-fast: 120ms;
+  --empty-min-height: 132px;
+  --font-body-line: 23px;
+  --font-body-size: 14px;
+  --font-body-weight: 400;
+  --font-brand-line: 28px;
+  --font-brand-size: 18px;
+  --font-family: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", sans-serif;
+  --font-meta-line: 20px;
+  --font-meta-size: 12px;
+  --font-meta-weight: 400;
+  --font-metric-line: 34px;
+  --font-metric-size: 28px;
+  --font-metric-weight: 700;
+  --font-mono: Inter, "Segoe UI", sans-serif;
+  --font-section-line: 28px;
+  --font-section-size: 17px;
+  --font-section-weight: 700;
+  --font-stat-line: 28px;
+  --font-stat-size: 26px;
+  --font-strong-weight: 600;
+  --font-title-family: var(--font-family);
+  --font-title-line: 30px;
+  --font-title-size: 22px;
+  --font-title-weight: 700;
+  --grid-row-height: 64px;
+  --grid-time-col: 88px;
+  --header-height: 56px;
+  --icon-box: 36px;
+  --icon-box-sm: 24px;
+  --icon-size: 24px;
+  --icon-size-lg: 24px;
+  --icon-size-sm: 16px;
+  --login-width: 480px;
+  --metric-columns: 2;
+  --metric-min-height: 64px;
+  --motion-enter-duration: 180ms;
+  --motion-farm-timing: steps(6, end);
+  --motion-sheen-duration: 24s;
+  --motion-sky-duration: 32s;
+  --motion-sky-scale: 1.025;
+  --motion-sky-travel: 12px;
+  --nav-height: 64px;
+  --opacity-scene: 1;
+  --opacity-scrim: 0.35;
+  --opacity-sheen: 0;
+  --panel-frame-width: 1px;
+  --panel-padding: 16px;
+  --progress-height: 8px;
+  --public-max: 640px;
+  --public-min-height: 320px;
+  --radius-card: var(--radius-lg);
+  --radius-control: var(--radius-sm);
+  --radius-pill: var(--radius-sm);
+  --radius-seat: var(--radius-sm);
+  --row-edit-min-height: 60px;
+  --row-min-height: 64px;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --scene-position: center;
+  --seat-cell: 48px;
+  --shadow-card: 0 2px 10px rgba(66,44,27,.055);
+  --shadow-glass: none;
+  --shadow-panel: var(--shadow-popover);
+  --shadow-raise: none;
+  --shadow-small: none;
+  --shell-column-gap: 24px;
+  --shell-max: 1920px;
+  --shell-outer: 0px;
+  --nav-item-width: 44px;
+  --sky-mobile-max: 768px;
+  --sky-sheen-angle: 110deg;
+  --sky-sheen-color: rgba(255, 255, 255, 0.55);
+  --space-block-inner: 8px;
+  --space-card: 16px;
+  --space-control-x: 12px;
+  --space-grid-gap: 4px;
+  --space-inline: 8px;
+  --space-page-x: 12px;
+  --space-row-x: 16px;
+  --space-row-y: 12px;
+  --space-section: 16px;
+  --space-stack: 12px;
+  --space-stack-tight: 4px;
+  --statusbar-height: 28px;
+  --surface-content: var(--paper-light);
+  --surface-edge-dark: var(--sand);
+  --surface-inset: var(--paper);
+  --surface-panel: var(--paper);
+  --timeline-time-width: 104px;
+  --toolbar-height: 52px;
+  --viewport-height: 100dvh;
+  --wb-areas: 'summary' 'context' 'primary' 'deadlines' 'courses';
+  --wb-columns: minmax(0,1fr);
+  --wb-context-columns: minmax(0,1fr);
+  --wb-context-leading: 44px;
+  --wb-course-columns: minmax(0,1fr);
+  --wb-course-search-width: 144px;
+  --wb-day-direction: column;
+  --wb-day-height: 58px;
+  --wb-metric-height: 84px;
+  --wb-scrim: rgba(41,37,34,.38);
+  --wb-search-columns: minmax(0,1fr);
+  --wb-task-columns: auto minmax(0,1fr);
+  --wb-trailing-align: flex-start;
+  --wb-trailing-column: 2;
+  --z-nav: 20;
+  --z-overlay: 30;
+  --z-sky: -1;
+  --xjtu-red: #8B1E2D;
+  --xjtu-red-hover: #741725;
+  --xjtu-red-soft: #F2E3E1;
+  --paper: #F8F4EC;
+  --paper-light: #FFFCF6;
+  --paper-deep: #EFE5D7;
+  --sand: #D9C6AE;
+  --sepia: #A88768;
+  --ink: #292522;
+  --ink-muted: #756B61;
+  --ink-faint: #9B9084;
+  --success: #557A54;
+  --warning: #B87932;
+  --danger: #A63D35;
+  --border: #E4D6C4;
+  --divider: #EDE3D7;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --shadow-popover: 0 8px 24px rgba(66,44,27,.12);
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --sidebar-width: 216px;
+  --sidebar-compact: 72px;
+  --brand-width: 176px;
+  --brand-height: 48px;
+  --nav-item-height: 44px;
+  --mobile-day-width: 44px;
+  --campus-tower-width: 200px;
+  --campus-gate-width: 340px;
+  --campus-leaf-width: 300px;
+  --campus-footer-height: 140px;
+  --campus-edge-opacity: .14;
+  --campus-tower-opacity: .38;
+  --campus-ginkgo-opacity: .35;
+  --texture-opacity: .045;
+  --dust-opacity: .06;
+  --campus-bottom-space: 120px;
+  --switch-width: 44px;
+  --switch-height: 26px;
+  --switch-thumb: 20px;
+  --switch-inset: 2px;
+  --switch-travel: 18px;
+  --shell-outline: 1px solid #E4D6C4;
+}
+@media (min-width: 768px) {
+  :root {
+    --shell-outer: 16px;
+    --board-padding: 24px;
+    --header-height: 64px;
+    --font-title-size: 24px;
+    --font-title-line: 32px;
+    --metric-columns: 4;
+    --wb-context-columns: repeat(2,minmax(0,1fr));
+    --wb-course-columns: repeat(2,minmax(0,1fr));
+    --wb-search-columns: minmax(0,1fr) minmax(0,.6fr);
+    --wb-task-columns: auto minmax(0,1fr) auto;
+    --wb-trailing-column: auto;
+    --wb-trailing-align: flex-end;
+    --wb-areas: 'summary' 'deadlines' 'primary' 'context' 'courses';
+  }
+}
+@media (min-width: 1024px) {
+  :root {
+    --sidebar-width: 72px;
+    --board-padding: 28px;
+    --wb-course-columns: repeat(3,minmax(0,1fr));
+  }
+}
+@media (min-width: 1280px) {
+  :root {
+    --sidebar-width: 216px;
+    --wb-columns: minmax(0,1fr) minmax(280px,.43fr);
+    --wb-context-columns: minmax(0,1fr);
+    --wb-areas: 'summary context' 'deadlines context' 'primary context' 'courses context';
+  }
+}
+
+:root { --campus-brand-surface:rgba(255,252,246,.7); --sync-panel-width:296px; --sync-panel-max:78vw; --paper-tile:512px; --campus-tower-height:300px; --campus-leaf-height:136px; }
+
+:root { --metric-icon-size:28px; --assignment-row-height:76px; }
+
+:root { --leaf-sway:2deg; }
+
+:root { --seat-stat-columns:repeat(2,minmax(0,1fr)); --settings-cols:minmax(0,1fr); --settings-trailing-max:180px; --mobile-only:block; --desktop-only:none; }
+@media (min-width:768px) { :root { --seat-stat-columns:repeat(4,minmax(0,1fr)); --settings-cols:repeat(2,minmax(0,1fr)); --mobile-only:none; --desktop-only:flex; } }
+
+:root { --campus-leaf-width:180px; }
+@media (min-width:768px) { :root { --campus-leaf-width:300px; } }
+
+:root { --catalog-max:1200px; --catalog-card-min:220px; --catalog-image-height:180px; }
+
+:root {
+  --floor-toolbar-gap:16px;
+  --floor-controls-basis:320px;
+  --floor-controls-max:600px;
+  --floor-control-columns:minmax(0,.8fr) minmax(0,1fr);
+}
+@media (min-width:768px) {
+  :root {
+    --floor-toolbar-gap:24px;
+    --floor-control-columns:minmax(0,.65fr) minmax(0,1fr);
+  }
+}

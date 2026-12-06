@@ -1,0 +1,90 @@
+/* 基础重置：只引用语义 Token（REQ-026）。 */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-family);
+  font-size: var(--font-body-size);
+  line-height: var(--font-body-line);
+  font-weight: var(--font-body-weight);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: var(--color-primary-text);
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  text-align: left;
+}
+
+svg {
+  display: block;
+  flex: 0 0 auto;
+}
+
+:focus-visible {
+  outline: var(--border-strong) solid var(--color-primary);
+  outline-offset: var(--border-strong);
+}
+
+::selection {
+  background: var(--color-primary-bg);
+  color: var(--color-text);
+}
+
+* {
+  scrollbar-color: var(--color-border-strong) var(--surface-panel);
+}
+
+input,
+textarea {
+  caret-color: var(--color-primary);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--color-text-secondary);
+  opacity: 1;
+}
